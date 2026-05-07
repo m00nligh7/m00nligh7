@@ -2,7 +2,7 @@
 <h3 align="center">A passionate developer, who loves programming, hacking and learning new things 😜</h3>
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=m00nligh7&label=Profile%20views&color=0e75b6&style=flat" alt="m00nligh7" /> </p>
 
-- 🔭 I’m currently working on [Shadow](https://github.com/m00nligh7/Shadow)
+- 🔭 I’m currently working non-stop to improve my coding :)
 
 - 🌱 I’m currently learning **Python, Java and Rust**
 
