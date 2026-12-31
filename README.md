@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm MoonLight</h1>
-<h3 align="center">A passionate developer, who loves programming, pentesting and learning new things 😜</h3>
+<h3 align="center">A passionate developer, who loves programming and learning new things 😜</h3>
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=m00nligh7&label=Profile%20views&color=0e75b6&style=flat" alt="m00nligh7" /> </p>
 
 - 🔭 I’m currently working non-stop to improve my coding :)
