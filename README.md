@@ -4,7 +4,7 @@
 
 - 🔭 I’m currently working non-stop to improve my coding :)
 
-- 🌱 I’m currently learning **Python, Java and Rust**
+- 🌱 I’m currently learning **Java and Rust**
 
 - 🤫 I’m looking to collaborate on **some projects :)**
 
